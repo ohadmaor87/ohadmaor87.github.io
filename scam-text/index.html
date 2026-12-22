@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a suspicious text | The Social AI</title><meta name="description" content="Check a suspicious text: the steps from the video.">
+<style>*{box-sizing:border-box}body{margin:0;background:#F6F1E9;color:#1B2433;font:19px/1.55 system-ui,-apple-system,sans-serif}
+main{max-width:620px;margin:0 auto;padding:36px 20px 60px}.by{font-size:16px;font-weight:600;color:#4A5568;margin:0 0 6px}
+h1{font-size:34px;line-height:1.18;margin:0 0 26px;text-wrap:balance}ol{padding:0;margin:0;list-style:none;counter-reset:s}
+li{counter-increment:s;position:relative;padding:0 0 22px 52px}li::before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;
+border-radius:50%;background:#1B2433;color:#fff;font-weight:700;display:grid;place-items:center}li p{margin:0 0 8px}
+.q{background:#fff;border:1px solid #DDD3C3;border-radius:14px;padding:18px;margin:4px 0 12px}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;background:#17633F;color:#fff;padding:14px 22px;min-height:48px;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #0B57D0;outline-offset:3px}.note{border-top:1px solid #DDD3C3;margin:6px 0 0;padding-top:20px}
+footer{margin-top:28px;font-size:16px;color:#4A5568}a{color:#0B4FBF}</style></head><body><main><p class="by">The Social AI</p><h1>Check a suspicious text</h1>
+<ol><li><p>Don&#x27;t tap the link, and don&#x27;t reply.</p></li><li><p>Take a screenshot of the text.</p><p>iPhone: press the side button and volume up together. With a Home button: press the side button and Home.</p><p>Android: press power and volume down together.</p></li><li><p>Open Claude, tap + and add the screenshot.</p></li><li><p>Paste this:</p><div class="q" id="q">Is this text a scam? Give me the three biggest red flags and one safe way to check. Just four short bullets, nothing else.</div><button id="c" type="button">Copy the question</button></li></ol><div class="note"><p>Claude can miss a good fake, so always check for yourself. Type the agency&#x27;s web address, or call the number on an old bill. Never use the link or number in the text.</p></div>
+<footer>These are the steps from our video on <a href="https://www.youtube.com/@The-Social-AI">YouTube</a>. <a href="https://the-socials-newsletter.beehiiv.com/subscribe?utm_source=guide&amp;utm_campaign=c-20261222-scam-text">Get new guides by email</a>.</footer></main>
+<script>document.getElementById('c').onclick=async function(){const q=document.getElementById('q');
+try{await navigator.clipboard.writeText(q.textContent);this.textContent='Copied'}
+catch(e){const r=document.createRange();r.selectNodeContents(q);const s=getSelection();s.removeAllRanges();s.addRange(r);this.textContent='Selected, now copy it'}}</script>
+</body></html>
